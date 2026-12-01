@@ -1,0 +1,7 @@
+# Optional libraries for models/thermodynamic/ and its tests. They need Python 3.10 or
+# later, and the newest jax needs Python 3.12 or later. Production code never imports
+# them. The versions below ran the THRML and NIR tests on Python 3.12.10 on 2026-10-13.
+thrml>=0.1.4       # installs jax through equinox. Tested with jax 0.11.2
+nir>=1.0.8
+nirtorch>=2.6
+brian2>=2.5.1
