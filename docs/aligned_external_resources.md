@@ -591,6 +591,42 @@ frontoparietal nodes, stronger during memory tasks than rest.
 
 ---
 
+## 10. Visual axis codes, mental imagery, and temporal selection under suppression (added 2026-12-01)
+
+*Two 2026 single-neuron studies from Doris Tsao's laboratory bridging visual representation
+geometry and conscious access. Cortex-centric rather than subcortical, so recorded as Tier 2
+measurement and representation inputs rather than a shift away from the tectum-first spine.*
+
+### 10.1 Wadia, Reed, Chung, Bateman, Mamelak, Rutishauser & Tsao (2026), "A shared code for perceiving and imagining objects in human ventral temporal cortex" (Tier 2)
+*Science* 392(6794):207-215, April 9, 2026, doi:10.1126/science.adt8343 (PMID 41955351). Peer reviewed.
+
+- **Why aligned:** Human single-neuron VTC recordings showing that ~80% of visually
+  responsive neurons encode objects via a distributed linear axis code, and ~40% of those
+  axis-tuned neurons reactivate the same code during voluntary mental imagery from memory.
+  Biological grounding for continuous, low-dimensional coordinate latents that stay reusable
+  offline (imagery / working memory) without collapsing stimulus identity, aligned with the
+  continuous RSSM latent (`--rssm-latent-mode continuous`) and DMTS memory retention.
+- **Plugs in:** `models/core/sensory_tectum.py` (continuous latent geometry), DMTS offline
+  reinstatement / working-memory probes.
+- **Honest caveat:** human ventral temporal cortex (cortical), not subcortical/tectal; does
+  not specify how downstream circuits distinguish internal imagery from retinal perception.
+
+### 10.2 Hesse, Lanfranchi, McGrory, Shi, Engel & Tsao (2026), "Rapid alternation of conscious and suppressed stimulus representations in the primate brain" (Tier 2)
+bioRxiv, October 16, 2026, doi:10.64898/2026.10.15.759299. **Preprint, not peer reviewed.**
+
+- **Why aligned:** Neuropixels recordings across macaque IT face patches and PFC during
+  binocular flash suppression show that during a constant stimulus and percept, neural
+  populations alternate ~15 times/sec between pure conscious micro-epochs (with amplified
+  feature tuning) and pure suppressed micro-epochs. Directly complements 9.12 (Vishne et al.
+  2023) by adding a temporal-selection / multiplexing hypothesis for conscious access beyond
+  static spatial localization.
+- **Plugs in:** `models/core/global_workspace.py` (temporal gating / selection probes),
+  sustained-versus-alternating readout tests.
+- **Honest caveat:** preprint awaiting peer review; macaque IT/PFC; as with section 8 and 9,
+  a ~15 Hz biological alternation rate has no direct Hz translation in this step-based agent.
+
+---
+
 ## Deliberately excluded (related but off-core)
 
 To keep the map aligned with the project's biological-emergentist thesis, these were left
@@ -656,3 +692,13 @@ Reports full text was reviewed from the owner's local copy (not committed), and 
 confirmed against the article header; Keller and Welling ICML 2023 was cited from the
 review's reference and the proceedings page URL, not fetched. The source list's preprint
 label for Karuvally et al. was corrected against the arXiv record in this pass.
+
+
+2026-12-01 addition, section 10. Fetched and confirmed via primary APIs: Wadia et al. 2026
+*Science* (Crossref DOI `10.1126/science.adt8343` and PubMed PMID `41955351` abstract: ~80%
+axis-coded VTC neurons, ~40% recapitulating code during imagery) and Hesse et al. 2026
+bioRxiv preprint (Crossref DOI `10.64898/2026.10.15.759299` and bioRxiv API abstract: ~15
+times/sec alternation between conscious and suppressed micro-epochs in macaque IT face
+patches and PFC, amplified tuning during conscious epochs; marked preprint, not peer
+reviewed). Full texts were not fetched; numbers above come strictly from the primary
+abstracts.
