@@ -1,5 +1,7 @@
 # The learned value of vision locks the workspace at some seeds. Prediction PASSED at 3 seeds
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 **Without `--learned-valence`, the 3 Gate B6 seeds that fired the kill rule stay under the
 limit.** Vision takes 0.786, 0.847 and 0.665 of ignited steps at seeds 64, 65 and 68,
 against 0.968, 0.976 and 0.996 with the flag. The agent spends about the same number of

@@ -1,5 +1,7 @@
 # Python versions: what the repo says, what ran, and a pre-stated check for a new environment
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 Date: 2026-10-13. Status: decided. The check and the follow-up check PASSED, and new
 result runs move to Python 3.12.10 with pyphi 1.2.0. The sections below are in the
 order in which they were written.

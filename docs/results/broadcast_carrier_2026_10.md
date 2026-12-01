@@ -1,5 +1,7 @@
 # The recorded winner is not the module whose vector the policy receives. With the merge that makes them agree, competition FAILED at 6 of 6 seeds
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 **With `--broadcast-merge top_winner`, where the policy receives the vector of the module
 with the highest bid, vision takes 0.990 to 1.000 of ignited steps at 6 of 6 seeds.** The
 same seeds with the default merge gave 0.564 to 0.846 and passed the competition criteria

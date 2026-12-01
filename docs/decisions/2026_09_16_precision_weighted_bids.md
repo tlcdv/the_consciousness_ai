@@ -1,5 +1,7 @@
 # Owner override and pre-stated Gate B3: reliability-weighted sense bids
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 Date of decision: 2026-09-16. Decided by the owner. Written BEFORE the runs it judges.
 
 ## What failed first

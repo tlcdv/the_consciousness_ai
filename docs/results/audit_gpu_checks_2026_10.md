@@ -1,5 +1,7 @@
 # GPU checks after the code audit, 2026-10-03
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 Four checks that the audit of 2026-09-25 could not run, because they need a GPU or a
 Python with pyphi. All ran on revision `d680aac`, Python 3.8.3, torch 2.4.1+cu121,
 pyphi 1.2.0, one job at a time. Completion was read from csv row counts. No default and

@@ -1,5 +1,7 @@
 # FAILED: vision and hearing now compete, and the workspace is silent on two thirds of steps
 
+> Note of 2026-12-01. Criterion 4 of these gates, called the task criterion or the task link below, measures whether the room moves the bids (level L1). It does not test behaviour (`docs/results/workspace_action_2026_11.md`, verdict 2). The numbers below are unchanged.
+
 > **Update, same day (Gate B2 below).** A tolerance ignition rule, chosen in an offline
 > replay and tested live on fresh seeds 48 to 50, removed the silence (0.307 to 0.316) with
 > real competition (audio wins 0.120 to 0.501 of ignited steps) and selective ignition.
@@ -222,7 +224,7 @@ the sound, and no bid carries how reliable vision is at that moment. The rule th
 sense counts more when the other is weak exists inside the tectum fusion, not in the
 workspace competition.
 
-## Why the task criterion failed, and a reliability check that also FAILED
+## Why the room to bid link (criterion 4, level L1) failed, and a reliability check that also FAILED
 
 The bids move against the hypothesis (Gate B2 records, 1990 steps per seed): the audio bid
 is higher with the light in view at all 3 seeds (0.517 against 0.419 out of view /
@@ -273,7 +275,7 @@ share of the total gain, so equal gains change nothing.
 | (3) selectivity, top-bid difference against null p95 | 0.134 / 0.054 | 0.084 / 0.045 | 0.095 / 0.015 |
 | KILL, a module at 0.95 or more | 0.775 | **0.961 vision** | 0.685 |
 
-**(4) TASK PASSED for the first time:** pooled Spearman rho 0.446 over 30 episodes,
+**(4) Room to bid link (criterion 4, level L1) PASSED for the first time:** pooled Spearman rho 0.446 over 30 episodes,
 one-sided permutation p 0.005, and rho above 0 at all 3 seeds (0.554 / 0.386 / 0.550). The
 gate still FAILS, because the KILL rule fired at seed 55 and criterion (1) failed there.
 
@@ -315,7 +317,7 @@ Four limits stated with the pass.
 4. A passed gate is not evidence of affect. Finding a light is automatic approach, which
    Feinberg and Mallatt exclude as evidence.
 
-## Gate B5, the Gate B4 criteria on the current code. FAILED on the task criterion
+## Gate B5, the Gate B4 criteria on the current code. FAILED on the room to bid link (criterion 4, level L1)
 
 Written before its runs (`docs/decisions/2026_09_16_precision_weighted_bids.md`, Gate B5).
 Two sets of runs with the Gate B4 flags and the default `--broadcast-merge`. Both were
@@ -358,7 +360,7 @@ Read over these 6 runs.
 4. The episode-index confound stands. The audio share rises with the episode number at 4
    of 6 seeds (rho 0.45 or more).
 
-## Gate B6, 10 fresh seeds on the repaired code. FAILED on competition at 3 seeds, the task link PASSED
+## Gate B6, 10 fresh seeds on the repaired code. FAILED on competition at 3 seeds, the room to bid link (criterion 4, level L1) PASSED
 
 Written before its runs (`docs/decisions/2026_09_16_precision_weighted_bids.md`, Gate B6),
 with two questions and a separate verdict for each. Seeds 63 to 72, Gate B4 flags, default
