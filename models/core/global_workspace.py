@@ -27,7 +27,7 @@ class WorkspaceState:
     broadcast_strength: float # Activation level (0.0 - 1.0)
     competition_results: dict[str, float]
     
-    # Consciousness metrics
+    # Access metrics (field names kept for log and test compatibility)
     phi_value: float = 0.0
     is_conscious: bool = False
     focus_topic: str = "idle"
@@ -56,7 +56,15 @@ class WorkspaceState:
 
 class GlobalWorkspace:
     """
-    Implementation of Global Neuronal Workspace (GNW) for artificial consciousness.
+    Global Neuronal Workspace (GNW): competition, ignition and broadcast of content.
+
+    Ignition marks conscious access, which content gets broadcast to the other
+    modules. It does not mark the conscious state itself. The project's working
+    view places that state in the subcortical core, the optic tectum and midbrain
+    (Feinberg and Mallatt, Merker), whose function the architecture models as an
+    abstraction. The workspace widens and shares the content. The field names
+    `is_conscious` and `qualia_vector` are kept for log and test compatibility.
+    Read them as "ignited" and "a proxy profile of the broadcast content".
     
     Upgrades:
     1. Sigmoid Ignition (Non-linear Phase Transition)
@@ -385,19 +393,20 @@ class GlobalWorkspace:
         self.state.broadcast_strength = current_strength
         self.state.competition_results = bound_bids
 
-        # 6. Determine Consciousness: this moment is conscious when its salience
+        # 6. Determine access (ignition): this content ignites when its salience
         # exceeds the recent baseline (ignition_val >= 0.5 <=> input_energy >=
         # baseline). Selective by construction, unlike the old absolute-threshold
         # check on the reverberated state that saturated to always-True.
         self.state.is_conscious = bool(ignition_val >= 0.5)
         
-        # 7. Select Winners (If Conscious)
+        # 7. Select Winners (If Ignited)
         winners = []
         if self.state.is_conscious:
             winners = self._resolve_competition(bound_bids)
         self.state.winners = list(winners)
             
-        # 8. IIT & Qualia Calculation (Only if Conscious)
+        # 8. Phi and content profile (only on ignition). The qualia vector is a
+        # proxy profile of the broadcast content, not a measure of experience.
         if self.state.is_conscious:
             # Create Abstract Activation Tensor
             workspace_tensor = self._bids_to_tensor(bound_bids)
@@ -435,7 +444,7 @@ class GlobalWorkspace:
             # prediction to test, not a built-in identity.
             self.state.phi_value = phi
             
-            # Map to Qualia (Phenomenology)
+            # Map the broadcast to its content profile (kept under the qualia name)
             qualia = self.qualia_mapper.map_state(workspace_tensor, goal_vector)
             self.state.qualia_vector = qualia.to_vector()
             

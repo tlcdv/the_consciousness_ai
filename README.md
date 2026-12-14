@@ -91,7 +91,7 @@ Two interchangeable Kuramoto-based mechanisms, selectable at training time via `
 
 The empirical comparison between the two mechanisms is an open question.
 
-### 3. Global Workspace (Consciousness)
+### 3. Global Workspace (Broadcast)
 
 *   **Global Neuronal Workspace (GNW):** A central information bottleneck where distinct sensory streams compete for broadcast access. Implements sigmoid ignition, recurrent reverberation, and reentrant processing (5-10 adaptive cycles with predictive coding convergence).
 *   **Integrated Information (Phi), removed on 2026-11-03:** The project no longer uses Integrated Information Theory. By default phi is not computed (`--phi-control off`), and it does not act on exploration, reward or memory. `--phi-control on` reproduces the runs made before that date ([decision](docs/decisions/2026_11_03_phi_out_of_the_agent.md)).
