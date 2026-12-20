@@ -14,9 +14,9 @@
 
 <img width="1000" height="238" alt="The Consciousness Research, open source research" src="docs/assets/theconsciousness-horizontal-banner-v2-1.png" />
 
-[![Watch the video: Can we know who is aware? The mission of The Consciousness Research](docs/assets/video-mission-thumbnail.jpg)](https://youtu.be/VFn3BklISLU)
+[![Watch the video: Can we know who is aware? The mission of The Consciousness AI](docs/assets/video-mission-thumbnail.jpg)](https://www.youtube.com/shorts/aViqAGA0iuI)
 
-**Video:** [Watch "Can we know who is aware? The mission of The Consciousness Research" on YouTube](https://youtu.be/VFn3BklISLU)
+**Video:** [Watch "Can we know who is aware? The mission of The Consciousness AI" on YouTube](https://www.youtube.com/shorts/aViqAGA0iuI)
 
 **The Consciousness AI** is a research framework investigating the emergence of synthetic awareness. Unlike traditional AI that mimics intelligent output, this system generates behavior through an internal struggle for **Emotional Homeostasis**.
 
