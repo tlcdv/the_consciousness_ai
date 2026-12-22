@@ -34,7 +34,7 @@ This roadmap outlines the planned development phases for The Consciousness AI.
 - **Deliverables:**
   - **Oscillatory binding:** AKOrN Kuramoto oscillators integrated into GNW (replaces hardcoded synchrony multiplier).
   - **Sensory Tectum:** Topographic spatial maps with DreamerV3 RSSM world model, inverse effectiveness fusion (Stein & Meredith 1993).
-  - **Reentrant processing:** 5-10 adaptive convergence cycles with predictive coding.
+  - **Reentrant processing:** repeated workspace competition, up to 5 cycles per step in training (class default 10), stopping when the broadcast stops changing.
   - **Affective modulator:** Parallel valence field + arousal-threshold coupling (emotion modulates, does not compete).
   - **Self-model:** Body schema, interoceptive state, capability model.
   - **PAD homeostatic reward:** `Rtotal = Rext + lambda1*DeltaValence - lambda2*(Arousal - target)^2 + lambda3*Dominance`.

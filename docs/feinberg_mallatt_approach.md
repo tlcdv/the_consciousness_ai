@@ -86,18 +86,18 @@ The RSSM latent state serves as the isomorphic map. It's the agent's internal sp
 
 **Biological principle:** Conscious circuits require extensive back-and-forth communication between levels. Higher levels send predictions down; lower levels send prediction errors up. This creates loops, not chains.
 
-**Our implementation:** Our `ReentrantProcessor` runs 5-10 adaptive convergence cycles:
+**Our implementation:** Our `ReentrantProcessor` repeats the workspace competition, up to 5 cycles per step in training (class default 10):
 
 ```
 for each cycle:
     1. Specialists submit bids to the workspace
     2. Workspace selects winners and broadcasts
-    3. Broadcast is fed BACK to all specialists
-    4. Specialists update their processing based on top-down context
-    5. Check prediction error convergence → early termination if settled
+    3. Broadcast is fed BACK to vision and, when enabled and bidding, audio
+    4. They adjust their bids by a fixed rule (no input module runs again)
+    5. Check prediction error convergence → stop when the broadcast changes by less than 1 percent
 ```
 
-This matches biological cortical processing (~200ms, ~10ms per relay). Easy stimuli converge in 3-4 cycles; novel or ambiguous inputs use the full 10. The settled state after convergence IS the conscious content.
+The motivation is that cortical recurrence settles within about 200 ms. The code does not reproduce that timing. In the dark room runs of September 2026, 1976 to 1990 of 2000 steps stopped at 2 cycles, the minimum ([result](results/dark_room_senses_2026_09.md)). In the rubric recheck of 2026-10-31, the cycles changed the broadcast at 1820 to 2020 of 8000 steps in the covert runs and 80 to 242 of 8000 in the learning runs, and changed no module's content at any step ([result](results/rubric_recheck_2026_11.md)).
 
 ### 3.4 Affective System → Parallel Modulator (Not Competitor)
 
@@ -121,7 +121,7 @@ Emotion shapes the competition from outside rather than participating in it — 
 - Level 3: 8 higher capsules (16-D poses) for object categories
 - Level 4: 4 output capsules (16-D poses) for scene/workspace
 
-Multi-level reentrant feedback runs within the hierarchy: higher levels send predictions to lower levels, lower levels compute prediction errors and re-route. This runs inside each SensoryTectum forward pass, nested within the outer ReentrantProcessor settle loop. The biological analog is V1-LGN type reciprocal connections where predictions flow down and errors flow up.
+Multi-level reentrant feedback runs within the hierarchy: higher levels send predictions to lower levels, lower levels compute prediction errors and re-route. This runs inside each SensoryTectum forward pass, once per step, before the ReentrantProcessor settle loop starts. The settle loop does not run it again. The biological analog is V1-LGN type reciprocal connections where predictions flow down and errors flow up.
 
 ### 3.6 Global Workspace Integration
 
@@ -178,8 +178,8 @@ If this never occurs across training, the system is not exhibiting the kind of e
 3. **AKOrN oscillatory binding** synchronizes related representations
 4. Specialists compete for **Global Workspace** access
 5. Winners **ignite** and broadcast to all modules
-6. Broadcast feeds back to specialists (**reentrant processing**, 5-10 cycles)
-7. The settled state after convergence is the "conscious content"
+6. The broadcast returns to vision and, when enabled and bidding, audio, which adjust their bids, and the competition repeats (**reentrant settling**, up to 5 cycles in training)
+7. The broadcast after the last cycle goes to the policy. In 11 of 12 replayed gate runs the action did not depend on it ([result](results/workspace_action_2026_11.md))
 8. **Effective Information** is measured to quantify emergence. Phi was also measured until 2026-11-03, when the project dropped IIT
 
 ---
@@ -193,7 +193,7 @@ If this never occurs across training, the system is not exhibiting the kind of e
 | Cortex-centric models | Tectum-first (consciousness evolved before the cortex) |
 | Emotion competes with sensory processing | Emotion modulates from outside (parallel modulator) |
 | Binding via attention mechanisms | Binding via oscillatory synchronization (AKOrN/Kuramoto) |
-| Feedforward processing | Reentrant processing (5-10 adaptive cycles) |
+| Feedforward processing | Repeated workspace competition (up to 5 cycles in training, class default 10) |
 | Flat vector representations | Topographic spatial maps (world model as isomorphic map) |
 | Assumes emergence, measures nothing | Falsifies emergence with Effective Information validation |
 
@@ -262,7 +262,7 @@ The following documents in the repository provide deeper technical detail:
 |------|-----------|
 | `models/core/oscillatory_binding.py` | AKOrN Kuramoto oscillatory binding |
 | `models/core/sensory_tectum.py` | Sensory tectum with RSSM world model |
-| `models/core/reentrant_processor.py` | Reentrant processing (5-10 adaptive cycles) |
+| `models/core/reentrant_processor.py` | Repeated workspace competition with bid feedback |
 | `models/core/global_workspace.py` | Global Workspace with non-linear ignition |
 | `models/emotion/affective_modulator.py` | Affective parallel modulator (valence field + arousal coupling) |
 | `models/emotion/emotional_processing.py` | PAD emotional processing core |

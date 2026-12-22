@@ -402,6 +402,8 @@ This is not an approximation of what we need — it IS what we need. AKOrN provi
 
 ### Q3: RESOLVED — 5-10 Reentrant Cycles via Predictive Coding
 
+> **Correction, 2026-12-22.** The design below was not built as written. The code runs at least 2 and at most 5 cycles in training (class default 10), stops on the relative change of the broadcast, and runs no input module (tectum, audio) again. With default flags the content on offer stays the same. Only the bids, the oscillator phases and the ignition baseline move between cycles. The claim that the settled state is the conscious content is withdrawn. Phase 3 of Part 3 above and item 3 of Tier 1 in Part 6 below describe the same earlier design. See [the rubric recheck](results/rubric_recheck_2026_11.md).
+
 **Question**: How many reentrant cycles are needed for "settled" perception?
 
 **Answer: 5-10 cycles, matching biological cortical processing, using a predictive coding architecture.**

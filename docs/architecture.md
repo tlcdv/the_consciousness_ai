@@ -22,7 +22,7 @@ The system architecture fosters emergent consciousness through orchestrated spec
     *   **Global Workspace (GNW):** A central information bottleneck. Specialist modules (vision, audio, memory, body, semantic) compete for broadcast access via sigmoid ignition.
     *   **Oscillatory Binding (AKOrN):** Kuramoto oscillators synchronize module representations. Modules that process related information phase-lock into unified percepts.
     *   **Capsule Composition:** 4-level nested hierarchy (Sabour 2017) between tectum and workspace. Multi-level reentrant feedback: higher levels send predictions down, lower levels send errors up.
-    *   **Reentrant Processing:** 5-10 adaptive convergence cycles with predictive coding. The settled state after convergence IS the conscious content.
+    *   **Reentrant Settling:** Each step repeats the workspace competition for up to 5 cycles in training and stops once the broadcast changes by less than 1 percent between cycles (class defaults are 10 cycles and 5 percent). Between cycles, vision and, when enabled and bidding, audio adjust their bids by a fixed rule. No input module (tectum, audio) runs again. With default flags the content on offer stays the same. Only the bids, the oscillator phases and the ignition baseline move between cycles, so only the selection can change. In the rubric recheck of 2026-10-31, the cycles changed the broadcast at 1820 to 2020 of 8000 steps in the covert runs and 80 to 242 of 8000 in the learning runs, and changed no module's content at any step ([result](results/rubric_recheck_2026_11.md)).
     *   **Integrated Information (Phi), removed on 2026-11-03:** The project no longer uses Integrated Information Theory. Phi is not computed by default, and `--phi-control on` reproduces earlier runs ([decision](decisions/2026_11_03_phi_out_of_the_agent.md)).
     *   **Causal Emergence 2.0 (CE 2.0):** The current causal-emergence instrument (Hoel 2025, SVD heuristic on the transition probability matrix), superseding the deprecated Effective Information (EI, Hoel PNAS 2013). Reported at gate, workspace, and RSSM-latent levels behind `--log-ce2-every` (default off). Diagnostic only, under validation.
 
@@ -45,7 +45,7 @@ Consciousness emerges from the interaction of these feedback loops:
 
 3.  **Workspace Competition Loop:** Modules submit bids, AKOrN binding synchronizes related representations, sigmoid ignition selects winners, broadcast content reaches all modules.
 
-4.  **Reentrant Loop:** Broadcast feeds back to specialists (top-down prediction). Specialists update bids (bottom-up error). 5-10 cycles until convergence.
+4.  **Reentrant Loop:** Broadcast feeds back to specialists (top-down prediction). Vision and, when enabled and bidding, audio adjust their bids, and the competition runs again, up to 5 cycles in training (class default 10), until the broadcast stops changing. No input module recomputes its content.
 
 5.  **Consciousness-Action Loop:** Until 2026-11-03, phi-weighted exploration scaled noise inversely with integration level (high phi = exploit, low phi = explore). Since then phi does not act on the agent by default ([decision](decisions/2026_11_03_phi_out_of_the_agent.md)). The record of that earlier mechanism follows. As of 2026-05-17 the phi signal (both pyphi and RIIU pathways) is too small in absolute scale to drive measurable exploration changes; phi mean sits near 1e-4 to 3e-4. Gate reconstruction loss trains gate networks to predict broadcast dynamics. See `docs/preregistered_predictions.md` sections 7-8 for the empirical state of Phi-driven behavior.
 
@@ -62,7 +62,7 @@ Consciousness emerges from the interaction of these feedback loops:
 ### 1. `models/core/`
 *   **`global_workspace.py`**: Central workspace. Runs competition, AKOrN binding, sigmoid ignition, and reverberation.
 *   **`sensory_tectum.py`**: Topographic spatial maps with DreamerV3 RSSM, trimodal inverse effectiveness fusion, capsule composition.
-*   **`reentrant_processor.py`**: 5-10 adaptive convergence cycles wrapping GNW competition.
+*   **`reentrant_processor.py`**: Repeats the GNW competition up to 5 cycles per step in training (class default 10), with a fixed bid feedback rule.
 *   **`oscillatory_binding.py`**: AKOrN Kuramoto oscillatory neurons (ICLR 2025).
 *   **`capsule_composition.py`**: 4-level hierarchical capsule routing with multi-level reentrant feedback.
 *   **`retinotopic_encoder.py`**: Convolutional stack (the encoder the training loop uses) and an optional DINOv2-B/14 frozen backbone, off by default.

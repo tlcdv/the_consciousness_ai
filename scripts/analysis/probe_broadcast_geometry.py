@@ -1,7 +1,7 @@
 """
 Is the 256-D broadcast alive, or does it point one way for a whole run?
 
-The broadcast is the conscious content in this architecture. `workspace_state` keeps only
+The broadcast is the workspace output that the policy reads in this architecture. `workspace_state` keeps only
 its LENGTH (`broadcast.norm()`), so its DIRECTION has never been recorded during a run. An
 indirect estimate on 2026-08-17 inverted the memory bid formula and put the cosine between
 the current broadcast and its best recent match at 0.99999976 to 1.0

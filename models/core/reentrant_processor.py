@@ -1,20 +1,22 @@
 """
 Reentrant Processing Module (Phase 6)
 
-Implements the adaptive predictive coding loop that wraps the Global Workspace
-competition. Instead of a single pass (specialists → GNW → broadcast), this
-module runs 5-10 recurrent cycles where:
+Implements a loop that repeats the Global Workspace competition. Instead of a
+single pass (specialists → GNW → broadcast), this module runs the competition
+for up to max_cycles (default 10; train_rlhf uses 5) where:
 
     1. Specialists submit initial bids
     2. Workspace selects winners and broadcasts
     3. Specialists receive the broadcast (top-down prediction)
-    4. Specialists update their bids (bottom-up prediction error)
+    4. Specialists adjust their scalar bids from the distance between broadcast
+       and their last content, under the legacy rule (no input module runs
+       again; the bids, the oscillator phases and the ignition baseline move)
     5. Workspace re-competes with updated bids
     6. Repeat until prediction error stabilizes (or max cycles reached)
 
-Biological basis: Cortical recurrence settles within ~200ms (~5-10 relay 
-cycles at ~10ms per relay). Easy/familiar stimuli settle in 2-3 cycles.
-Novel or ambiguous stimuli require all 10.
+Motivation: cortical recurrence settles within about 200 ms.
+The loop stops when the relative change of the broadcast falls below
+convergence_threshold.
 
 Reference: Rao & Ballard (1999), Predictive Coding in the Visual Cortex.
 
@@ -52,12 +54,11 @@ class SettleResult:
 
 class ReentrantProcessor:
     """
-    Wraps the GNW competition in an adaptive convergence loop.
-    
-    This is the computational analog of cortical recurrence: top-down 
-    predictions meet bottom-up errors across multiple cycles until a 
-    stable "settled" percept emerges. The settled state IS the conscious 
-    content.
+    Wraps the GNW competition in a loop that repeats it with updated bids until
+    the broadcast stops changing. The final broadcast is what the policy
+    receives. The 2026-10-31 recheck (docs/results/rubric_recheck_2026_11.md)
+    found that the cycles change the broadcast at some steps and the content of
+    no input module.
     """
     
     def __init__(self, config: dict = None):

@@ -60,7 +60,7 @@ structure only, kept current from the actual tree.
 ### Workspace (consciousness)
 - `global_workspace.py` -- the GNW: competition, ignition, reverberation, broadcast, binding integration.
 - `capsule_composition.py` -- 4-level hierarchical capsule routing with multi-level reentrant feedback.
-- `reentrant_processor.py` -- 5-10 adaptive convergence cycles wrapping the competition.
+- `reentrant_processor.py` -- repeats the competition up to 5 cycles per step in training (class default 10) and runs no input module again.
 - `consciousness_gating.py` -- the 5-node gate subsystem (attention, stability, adaptation, coherence, confidence), the IIT substrate until 2026-11-03.
 - `gating_components.py` -- gate building blocks.
 - `qualia_mapper.py` -- phenomenological-state mapping from workspace content.
