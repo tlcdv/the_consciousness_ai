@@ -42,9 +42,9 @@ We posit that consciousness emerges when systems achieve sufficient organization
 
 **Video:** [Watch "Does a mind have to end when its body does?" on YouTube](https://youtu.be/V5Sqie8oiok). It goes from the 4-year replicants of Blade Runner to the biology of ageing, and to the idea that what stays in a brain may be its pattern of activity, not its material. That is the substrate-independence question this architecture studies in simulation.
 
-[![Watch the video: The Consciousness Research. Tokens vs. lived stakes](docs/assets/video-thumbnail.jpg)](https://youtu.be/5vOVLxMMIus)
+[![Watch the video: Does an AI have anything to lose?](docs/assets/video-anything-to-lose-thumbnail.jpg)](https://www.youtube.com/shorts/NNVON_e1Vog)
 
-**Video:** [Watch "The Consciousness Research. Tokens vs. lived stakes" on YouTube](https://youtu.be/5vOVLxMMIus)
+**Video:** [Watch "Does an AI have anything to lose?" on YouTube](https://www.youtube.com/shorts/NNVON_e1Vog). It asks what a chatbot loses when you close the chat, and shows a recorded session of the agent in the simulated dark room.
 
 ---
 
