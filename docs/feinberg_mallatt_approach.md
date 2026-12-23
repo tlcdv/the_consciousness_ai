@@ -20,9 +20,9 @@ Our project implements these biological principles as a working AI system, combi
 
 ## 2. What Feinberg & Mallatt Discovered
 
-[![Watch the short film on the Cambrian origin of awareness](assets/video-cambrian-thumbnail.jpg)](https://www.youtube.com/shorts/2S9jhgRTKWE)
+[![Watch the video: Is awareness 520 million years old?](assets/video-cambrian-thumbnail.jpg)](https://www.youtube.com/shorts/2S9jhgRTKWE)
 
-**Video:** [Watch the short film on the Cambrian origin of awareness on YouTube](https://www.youtube.com/shorts/2S9jhgRTKWE). It covers the origin, about 520 million years ago, that Feinberg and Mallatt propose.
+**Video:** [Watch "Is awareness 520 million years old?" on YouTube](https://www.youtube.com/shorts/2S9jhgRTKWE). It covers the origin, about 520 million years ago, that Feinberg and Mallatt propose.
 
 ### 2.1 Consciousness Is Not About the Cortex
 
