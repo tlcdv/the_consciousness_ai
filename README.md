@@ -298,7 +298,7 @@ the_consciousness_ai/
 
 ## Support the Project
 
-This research is self-funded. If you find it valuable, you can [support it directly](https://theconsciousness.ai/support/?utm_source=github&utm_medium=readme) with a one-time or monthly payment, or buy project gear in the [merchandise store](https://theconsciousness.ai/merch/). All of it funds the compute, infrastructure and development time behind this open-source project.
+If you find this research valuable, you can [support it directly](https://theconsciousness.ai/support/?utm_source=github&utm_medium=readme) with a one-time or monthly payment, or buy project gear in the [merchandise store](https://theconsciousness.ai/merch/). All of it funds the compute, infrastructure and development time behind this open-source project.
 
 ## Contributing
 
