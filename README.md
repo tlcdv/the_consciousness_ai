@@ -56,9 +56,9 @@ We posit that consciousness emerges when systems achieve sufficient organization
 
 The system is built on a biologically grounded architecture informed by Feinberg & Mallatt's neuroevolutionary theory of consciousness (*The Ancient Origins of Consciousness*, MIT Press 2016). Six special neurobiological features guide the design: hierarchical depth, isomorphic mapping, reciprocal connections, oscillatory binding, nested compositional hierarchies, and neuron type diversity.
 
-[![Watch the video: Did awareness begin 520 million years ago?](docs/assets/video-cambrian-thumbnail.jpg)](https://youtu.be/Zn8z_XOcuKM)
+[![Watch the short film on the Cambrian origin of awareness](docs/assets/video-cambrian-thumbnail.jpg)](https://www.youtube.com/shorts/2S9jhgRTKWE)
 
-**Video:** [Watch "Did awareness begin 520 million years ago?" on YouTube](https://youtu.be/Zn8z_XOcuKM). It shows the optic tectum of an early jawless fish, the structure the Sensory Tectum layer below is modeled on.
+**Video:** [Watch the short film on the Cambrian origin of awareness on YouTube](https://www.youtube.com/shorts/2S9jhgRTKWE). The Sensory Tectum layer below is modeled on the optic tectum, a midbrain structure of early vertebrates from that period.
 
 ### 1. Sensory Tectum (Perception)
 
