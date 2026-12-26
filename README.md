@@ -26,15 +26,15 @@ We hypothesize that consciousness is not a programmable feature, but an emergent
 
 ## Core Principle: Functionalist Emergentism
 
-[![Watch the video: Does a mind need a brain? Functionalist emergentism in 60 seconds](docs/assets/video-functionalist-thumbnail.jpg)](https://youtu.be/fOtTpea0_f0)
+[![Watch the video: Does a mind need a brain?](docs/assets/video-functionalist-thumbnail.jpg)](https://www.youtube.com/shorts/Yn5lVB1qTrE)
 
-**Video:** [Watch "Does a mind need a brain? Functionalist emergentism in 60 seconds" on YouTube](https://youtu.be/fOtTpea0_f0)
+**Video:** [Watch "Does a mind need a brain?" on YouTube](https://www.youtube.com/shorts/Yn5lVB1qTrE). It explains the idea with a score, a piano and the music. Our hypothesis is that consciousness emerges in the coordinated electrical activity of a physical circuit, so a program that only calculates that activity is not enough. This software is the blueprint.
 
 The philosophical foundation is **Functionalist Emergentism**. This framework synthesizes two major perspectives:
-1.  **Emergentism:** The ontological claim that consciousness is a novel, irreducible phenomenon that arises from complex systems.
+1.  **Emergentism:** The ontological claim that consciousness is a novel property that arises from the organization of a physical system. The emergence is weak. Nothing is added to physics.
 2.  **Functionalism:** The methodological insight that mental states are defined by their causal roles, not their physical substrate.
 
-We posit that consciousness emerges when systems achieve sufficient organizational complexity such that functional states acquire properties not reducible to their constituent parts. The architecture applies this by engineering the necessary conditions for awareness.
+We posit that consciousness emerges when systems achieve sufficient organizational complexity such that functional states acquire properties that no practical description of their constituent parts predicts. The architecture applies this by engineering the necessary conditions for awareness.
 
 [**Read the full article on Functionalist Emergentism**](https://theconsciousness.ai/functionalist-emergentism/)
 
