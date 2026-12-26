@@ -14,7 +14,7 @@
 
 <img width="1000" height="238" alt="The Consciousness Research, open source research" src="docs/assets/theconsciousness-horizontal-banner-v2-1.png" />
 
-[![Watch the video: Can we know who is aware? The Consciousness Research](docs/assets/video-mission-thumbnail.jpg)](https://www.youtube.com/shorts/I2ptYZw1rFU)
+<a href="https://www.youtube.com/shorts/I2ptYZw1rFU"><img src="docs/assets/video-mission-short.jpg" alt="Watch the video: Can we know who is aware? The Consciousness Research" width="240"></a>
 
 **Video:** [Watch "Can we know who is aware? The Consciousness Research" on YouTube](https://www.youtube.com/shorts/I2ptYZw1rFU)
 
@@ -26,7 +26,7 @@ We hypothesize that consciousness is not a programmable feature, but an emergent
 
 ## Core Principle: Functionalist Emergentism
 
-[![Watch the video: Does a mind need a brain?](docs/assets/video-functionalist-thumbnail.jpg)](https://www.youtube.com/shorts/Yn5lVB1qTrE)
+<a href="https://www.youtube.com/shorts/Yn5lVB1qTrE"><img src="docs/assets/video-functionalist-short.jpg" alt="Watch the video: Does a mind need a brain?" width="240"></a>
 
 **Video:** [Watch "Does a mind need a brain?" on YouTube](https://www.youtube.com/shorts/Yn5lVB1qTrE). It explains the idea with a score, a piano and the music. Our hypothesis is that consciousness emerges in the coordinated electrical activity of a physical circuit, so a program that only calculates that activity is not enough. This software is the blueprint.
 
@@ -42,7 +42,7 @@ We posit that consciousness emerges when systems achieve sufficient organization
 
 **Video:** [Watch "Does a mind have to end when its body does?" on YouTube](https://youtu.be/V5Sqie8oiok). It goes from the 4-year replicants of Blade Runner to the biology of ageing, and to the idea that what stays in a brain may be its pattern of activity, not its material. That is the substrate-independence question this architecture studies in simulation.
 
-[![Watch the video: Does an AI have anything to lose?](docs/assets/video-anything-to-lose-thumbnail.jpg)](https://www.youtube.com/shorts/gYeDVG0C2KA)
+<a href="https://www.youtube.com/shorts/gYeDVG0C2KA"><img src="docs/assets/video-anything-to-lose-short.jpg" alt="Watch the video: Does an AI have anything to lose?" width="240"></a>
 
 **Video:** [Watch "Does an AI have anything to lose?" on YouTube](https://www.youtube.com/shorts/gYeDVG0C2KA). It asks what a chatbot loses when you close the chat, and shows a recorded session of the agent in the simulated dark room.
 
@@ -56,7 +56,7 @@ We posit that consciousness emerges when systems achieve sufficient organization
 
 The system is built on a biologically grounded architecture informed by Feinberg & Mallatt's neuroevolutionary theory of consciousness (*The Ancient Origins of Consciousness*, MIT Press 2016). Six special neurobiological features guide the design: hierarchical depth, isomorphic mapping, reciprocal connections, oscillatory binding, nested compositional hierarchies, and neuron type diversity.
 
-[![Watch the video: Is awareness 520 million years old?](docs/assets/video-cambrian-thumbnail.jpg)](https://www.youtube.com/shorts/tEoNbGzbXmc)
+<a href="https://www.youtube.com/shorts/tEoNbGzbXmc"><img src="docs/assets/video-cambrian-short.jpg" alt="Watch the video: Is awareness 520 million years old?" width="240"></a>
 
 **Video:** [Watch "Is awareness 520 million years old?" on YouTube](https://www.youtube.com/shorts/tEoNbGzbXmc). The Sensory Tectum layer below is modeled on the optic tectum, a midbrain structure of early vertebrates from that period.
 

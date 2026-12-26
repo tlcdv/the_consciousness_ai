@@ -20,7 +20,7 @@ Our project implements these biological principles as a working AI system, combi
 
 ## 2. What Feinberg & Mallatt Discovered
 
-[![Watch the video: Is awareness 520 million years old?](assets/video-cambrian-thumbnail.jpg)](https://www.youtube.com/shorts/tEoNbGzbXmc)
+<a href="https://www.youtube.com/shorts/tEoNbGzbXmc"><img src="assets/video-cambrian-short.jpg" alt="Watch the video: Is awareness 520 million years old?" width="240"></a>
 
 **Video:** [Watch "Is awareness 520 million years old?" on YouTube](https://www.youtube.com/shorts/tEoNbGzbXmc). It covers the origin, about 520 million years ago, that Feinberg and Mallatt propose.
 
